@@ -1,7 +1,7 @@
 url: https://business.hahow.in/users/sign_in
-status: down
-code: 503
-responseTime: 239
-lastUpdated: 2026-12-22T16:11:33.310Z
+status: up
+code: 200
+responseTime: 626
+lastUpdated: 2026-12-22T16:49:14.783Z
 startTime: 2025-06-04T02:08:49.616Z
 generator: Upptime <https://github.com/upptime/upptime>
